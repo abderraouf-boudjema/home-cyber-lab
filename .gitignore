@@ -1,0 +1,9 @@
+logs/
+*.log
+*.tmp
+*.tar.gz
+*.zst
+*.bak
+.env
+id_ed25519*
+id_rsa*
