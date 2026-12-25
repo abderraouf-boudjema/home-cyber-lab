@@ -45,7 +45,29 @@ I use [Tailscale](https://tailscale.com/) on my Arch Linux server to establish s
 
 Combined with SSH, this allows me to remotely access and manage the server even when my workstation and server are connected to different networks.
 
-<img width="1010" height="1246" alt="image" src="https://github.com/user-attachments/assets/79f317b8-18cb-47d4-8b3f-425d15755765" />
+
+flowchart TB
+    internet((Internet))
+
+    subgraph Networks["Network Infrastructure"]
+        r1["Fibre Router"]
+        r2["Secondary Router"]
+    end
+
+    subgraph Lab["Home Cyber Lab"]
+        laptop["Laptop<br/>Parrot Security OS 7.5"]
+        server["Server<br/>Arch Linux"]
+    end
+
+    internet --- r1
+
+    laptop -. "Wi-Fi" .- r1
+    server -. "Wi-Fi" .- r1
+
+    laptop -- "Ethernet" --- r2
+    server -- "Ethernet" --- r2
+
+    laptop -. "SSH over Tailscale" .-> server
 
 ## Project Goals
 
