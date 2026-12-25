@@ -45,6 +45,8 @@ I use [Tailscale](https://tailscale.com/) on my Arch Linux server to establish s
 
 Combined with SSH, this allows me to remotely access and manage the server even when my workstation and server are connected to different networks.
 
+<img width="1010" height="1246" alt="image" src="https://github.com/user-attachments/assets/79f317b8-18cb-47d4-8b3f-425d15755765" />
+
 ## Project Goals
 
 This laboratory is a starting point for my cybersecurity learning journey.
