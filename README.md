@@ -30,44 +30,36 @@ I use a second computer as a dedicated server, running Arch Linux.
 | Storage | 512 GB HDD |
 | Role | Server and remote-access environment |
 
-## Network Infrastructure
+## Network Topology
 
 The lab uses two separate network connections:
 
-- **Wi-Fi Network:** Both machines can connect wirelessly through a fibre internet router.
-- **Ethernet Network:** The machines are also connected through a second router using Ethernet cables.
+- **Wi-Fi Network:** Both machines connect wirelessly through a fibre internet router.
+- **Ethernet Network:** Both machines are also connected through a secondary router using Ethernet cables.
 
-This setup gives me an opportunity to experiment with networking, connectivity, and communication between devices.
+The following diagram illustrates the network infrastructure:
+
+```mermaid
+flowchart TB
+    internet((Internet))
+    r1[Fibre router]
+    r2[Second router]
+    laptop[Laptop<br/>Parrot Security]
+    server[Server<br/>Arch Linux]
+
+    internet --- r1
+    laptop -. Wi-Fi .- r1
+    server -. Wi-Fi .- r1
+    laptop -- Ethernet --- r2
+    server -- Ethernet --- r2
+    laptop -. SSH over Tailscale .-> server
+```
 
 ## Remote Access
 
 I use [Tailscale](https://tailscale.com/) on my Arch Linux server to establish secure remote connectivity.
 
 Combined with SSH, this allows me to remotely access and manage the server even when my workstation and server are connected to different networks.
-
-
-flowchart TB
-    internet((Internet))
-
-    subgraph Networks["Network Infrastructure"]
-        r1["Fibre Router"]
-        r2["Secondary Router"]
-    end
-
-    subgraph Lab["Home Cyber Lab"]
-        laptop["Laptop<br/>Parrot Security OS 7.5"]
-        server["Server<br/>Arch Linux"]
-    end
-
-    internet --- r1
-
-    laptop -. "Wi-Fi" .- r1
-    server -. "Wi-Fi" .- r1
-
-    laptop -- "Ethernet" --- r2
-    server -- "Ethernet" --- r2
-
-    laptop -. "SSH over Tailscale" .-> server
 
 ## Project Goals
 
