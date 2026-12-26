@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CHANGELOG.md",
+                "file": "docs/hardware-inventory/hardware-inventory.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "CHANGELOG"
+              "title": "hardware-inventory"
             }
           }
         ]
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b0f8719ac742d940",
@@ -193,13 +194,20 @@
   },
   "active": "19ad753ed8833d5a",
   "lastOpenFiles": [
-    "docs/01-network-setup.md",
+    "README.md",
+    "docs/hardware-inventory/hardware-inventory.md",
+    "infrastructure/diagrams",
+    "infrastructure/network",
+    "infrastructure/operating-systems",
+    "docs/hardware-inventory",
+    "infrastructure/hardware",
+    "infrastructure",
     "CHANGELOG.md",
+    "docs/01-network-setup.md",
     "SECURITY.md",
     "labs",
     "scripts",
     "configs",
-    "docs/baseline.md",
-    "README.md"
+    "docs/baseline.md"
   ]
 }
