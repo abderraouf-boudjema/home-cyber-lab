@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/01-network-setup.md",
+                "file": "CHANGELOG.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01-network-setup"
+              "title": "CHANGELOG"
             }
           }
         ]
@@ -191,13 +191,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "8e938e1aa012688c",
+  "active": "19ad753ed8833d5a",
   "lastOpenFiles": [
+    "docs/01-network-setup.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
     "labs",
     "scripts",
     "configs",
     "docs/baseline.md",
-    "docs/01-network-setup.md",
     "README.md"
   ]
 }
