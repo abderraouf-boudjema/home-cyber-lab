@@ -22,13 +22,13 @@ My primary machine is a laptop running Parrot Security OS.
 
 I use a second computer as a dedicated server, running Arch Linux.
 
-| Component | Specification |
-|---|---|
-| Operating System | Arch Linux |
-| CPU | Intel Core i3 |
-| RAM | 2 GB |
-| Storage | 512 GB HDD |
-| Role | Server and remote-access environment |
+| Component        | Specification                        |
+| ---------------- | ------------------------------------ |
+| Operating System | Arch Linux                           |
+| CPU              | Intel Core i3                        |
+| RAM              | 2 GB                                 |
+| Storage          | 500 GB HDD                           |
+| Role             | Server and remote-access environment |
 
 ## Network Topology
 
@@ -57,10 +57,15 @@ flowchart TB
 
 ## Remote Access
 
-I use [Tailscale](https://tailscale.com/) on my Arch Linux server to establish secure remote connectivity.
+I use [Tailscale](https://tailscale.com/) on both machines to establish secure remote connectivity.
 
 Combined with SSH, this allows me to remotely access and manage the server even when my workstation and server are connected to different networks.
 
+## Documentation
+
+- [Hardware inventory](docs/hardware-inventory/hardware-inventory.md)
+- [Operating systems](docs/operating-systems/operating-systems.md)
+- [Network topology](docs/network/network.md)
 ## Project Goals
 
 This laboratory is a starting point for my cybersecurity learning journey.
