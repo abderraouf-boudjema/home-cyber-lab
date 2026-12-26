@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/hardware-inventory/hardware-inventory.md",
+                "file": "docs/operating-systems/operating-systems.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "hardware-inventory"
+              "title": "operating-systems"
             }
           }
         ]
@@ -194,8 +194,10 @@
   },
   "active": "19ad753ed8833d5a",
   "lastOpenFiles": [
-    "README.md",
     "docs/hardware-inventory/hardware-inventory.md",
+    "docs/operating-systems/operating-systems.md",
+    "docs/operating-systems",
+    "README.md",
     "infrastructure/diagrams",
     "infrastructure/network",
     "infrastructure/operating-systems",
