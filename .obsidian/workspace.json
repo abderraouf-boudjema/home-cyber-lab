@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/network/network.md",
+                "file": "docs/architecture/architecture.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "network"
+              "title": "architecture"
             }
           }
         ]
@@ -194,12 +194,14 @@
   },
   "active": "19ad753ed8833d5a",
   "lastOpenFiles": [
-    "docs/operating-systems/operating-systems.md",
     "docs/network/network.md",
-    "docs/network",
+    "docs/architecture/architecture.md",
+    "docs/architecture",
     "docs/hardware-inventory/hardware-inventory.md",
-    "docs/operating-systems",
     "README.md",
+    "docs/operating-systems/operating-systems.md",
+    "docs/network",
+    "docs/operating-systems",
     "infrastructure/diagrams",
     "infrastructure/network",
     "infrastructure/operating-systems",
@@ -210,7 +212,6 @@
     "docs/01-network-setup.md",
     "SECURITY.md",
     "labs",
-    "scripts",
     "docs/baseline.md"
   ]
 }
