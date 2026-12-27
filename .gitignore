@@ -7,3 +7,4 @@ logs/
 .env
 id_ed25519*
 id_rsa*
+.obsidian/
