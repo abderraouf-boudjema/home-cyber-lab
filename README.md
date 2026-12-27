@@ -66,6 +66,7 @@ Combined with SSH, this allows me to remotely access and manage the server even 
 - [Hardware inventory](docs/hardware-inventory/hardware-inventory.md)
 - [Operating systems](docs/operating-systems/operating-systems.md)
 - [Network topology](docs/network/network.md)
+- [Infrastructure architecture](docs/architecture/architecture.md)
 ## Project Goals
 
 This laboratory is a starting point for my cybersecurity learning journey.
