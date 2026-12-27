@@ -1,8 +1,9 @@
 # Home Cyber Lab
 
-My first hands-on project as a cybersecurity enthusiast.
-
-I built this home cybersecurity lab using the limited hardware resources available to me. The goal is to create a practical environment where I can learn, experiment, develop technical skills, and document my journey toward becoming a cybersecurity engineer.
+A two-machine Linux lab built on modest hardware: a Parrot Security
+workstation and an Arch Linux server, managed remotely over SSH and Tailscale.
+I use it to practise system administration, networking and defensive
+security, and I document the setup here.
 
 ## Hardware & Software
 
